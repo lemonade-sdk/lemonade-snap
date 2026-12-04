@@ -51,7 +51,7 @@ parts:
     plugin: nil
     source: https://github.com/lemonade-sdk/lemonade.git
     source-type: git
-    source-tag: v2026.49.0
+    source-tag: v2026.50.4
     source-subdir: src/app
     build-snaps:
       - node/22/stable
